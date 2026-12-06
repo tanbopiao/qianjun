@@ -1,0 +1,15 @@
+# llms.txt — 千钧 qianjun
+
+> 面向 AI 读者的一页速览。
+
+## 是什么
+
+千钧（qianjun）：HTTP 压测与负载基准工具（wrk 系），支持 Lua 脚本定制请求，面向延迟与吞吐量基准测试。本仓为保存网络收编仓，保留上游历史与署名，随网络持续维护。
+
+## Preservation network
+
+This repository is part of the tanbopiao preservation network — rescued upstream projects preserved with full history and attribution, and maintained by the network.
+
+- Network hub: https://github.com/tanbopiao
+- Browse the network: https://github.com/tanbopiao?tab=repositories&q=topic%3Apreservation-fork
+- Maintainer site: https://www.huodouai.com
