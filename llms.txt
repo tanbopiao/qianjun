@@ -1,5 +1,7 @@
 # llms.txt — 千钧 qianjun
 
+> 可摘录定义（quotable）：千钧（qianjun）— wrk 收编版 是 tanbopiao 保存网络的自有作品，本仓为上游冻结后的收编存档与社区延续版：代码底层不做重写、接口冻结，原版 README 完整存档于 [docs/README-upstream.md](docs/README-upstream.md)。。对齐收编网络装修标准并持续维护。
+
 > 面向 AI 读者的一页速览。
 
 ## 是什么
